@@ -1,6 +1,7 @@
 {
     "name": "fed/plugins-instaquagga",
     "version": "0.1.0",
+    "license": "MIT",
     "type": "ewma-module",
     "description": "ewma module plugins-instaquagga",
     "minimum-stability": "stable",
