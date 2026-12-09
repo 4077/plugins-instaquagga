@@ -1,0 +1,12 @@
+{
+    "name": "fed/plugins-instaquagga",
+    "version": "0.1.0",
+    "type": "ewma-module",
+    "description": "ewma module plugins-instaquagga",
+    "minimum-stability": "stable",
+    "require": {
+        "php": ">=8.5",
+        "fed/ewma": "*",
+        "fed/std": "*"
+    }
+}
